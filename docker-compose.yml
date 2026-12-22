@@ -1,0 +1,27 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "8000:8000"
+    environment:
+      RPM_API_TOKEN: ${RPM_API_TOKEN:-dev-clinician-token}
+      RPM_DB_PATH: /app/data/remotion_rpm.db
+    volumes:
+      - rpm_data:/app/data
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: ../Dockerfile.frontend
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_BACKEND_URL: http://backend:8000
+      VITE_RPM_API_TOKEN: ${RPM_API_TOKEN:-dev-clinician-token}
+    depends_on:
+      - backend
+
+volumes:
+  rpm_data:

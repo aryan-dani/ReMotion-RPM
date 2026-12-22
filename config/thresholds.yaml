@@ -1,0 +1,86 @@
+storage:
+  sqlite_path: "data/remotion_rpm.db"
+  edge_queue_path: "data/edge_buffer.db"
+
+security:
+  token_env_var: "RPM_API_TOKEN"
+  default_dev_token: "dev-clinician-token"
+  cors_origins_env_var: "RPM_CORS_ORIGINS"
+  default_cors_origins:
+    - "http://127.0.0.1:5173"
+    - "http://localhost:5173"
+    - "http://127.0.0.1:5174"
+    - "http://localhost:5174"
+    - "http://127.0.0.1:5175"
+    - "http://localhost:5175"
+
+baselines:
+  warmup_samples_per_regime: 18
+  ewma_alpha: 0.025
+  adaptation_max_z: 2.0
+  min_signal_quality: 0.65
+  mad_floors:
+    hr: 4.5
+    spo2: 0.9
+    temp_c: 0.2
+    rr: 1.5
+    systolic_bp: 6.5
+    diastolic_bp: 4.5
+    rom_deg: 6.0
+
+detectors:
+  z_warn: 2.7
+  z_crit: 4.0
+  persistence_warn_ticks: 2
+  cusum_k: 0.55
+  cusum_h: 4.2
+  hr_brady_rest_floor: 48.0
+  hr_brady_beta_blocker_floor: 42.0
+  hr_brady_drop_delta: 18.0
+  beta_blocker_exertion_cap_delta: 10.0
+  beta_blocker_hrr_min_drop_bpm: 8.0
+  spo2_warn_floor: 91.5
+  spo2_crit_floor: 88.0
+  spo2_rapid_drop_pct: 3.2
+  temp_warn_c: 37.9
+  temp_crit_c: 38.6
+  rr_warn_high: 22.0
+  rr_crit_high: 27.0
+  rr_warn_low: 10.0
+  rr_crit_low: 8.0
+  bp_sys_crit_high: 180.0
+  bp_sys_crit_low: 90.0
+  bp_sys_warn_high: 156.0
+  bp_dia_warn_high: 96.0
+  bp_dia_crit_high: 110.0
+  bp_dia_crit_low: 55.0
+  hrr_min_drop_bpm: 12.0
+  hrr_window_sec: 35.0
+  rom_drop_ratio: 0.72
+  fall_conf_min: 0.70
+  sensor_detached_streak: 6
+  isolation_forest_contamination: 0.04
+  isolation_forest_score_threshold: -0.06
+  isolation_forest_standalone_enabled: true
+  isolation_forest_standalone_streak: 3
+  gap_suppression_sec: 8.0
+
+forecaster:
+  window_size: 24
+  holt_alpha: 0.35
+  holt_beta: 0.14
+  holt_damping: 0.85
+  horizon_steps: 12
+  step_interval_sec: 2.0
+  display_time_scale_note: "Accelerated demo: 12 steps = 24s sim time (maps to ~2h only at 10-min sampling)"
+  deterioration_ews_threshold: 48
+
+alerts:
+  cooldown_critical_s: 20.0
+  cooldown_warning_s: 45.0
+  cooldown_info_s: 90.0
+  auto_resolve_clean_streak: 4
+  device_offline_timeout_s: 30.0
+  recommended_home_offline_timeout_s: 900.0
+  battery_low_warn_pct: 20.0
+  battery_crit_pct: 10.0

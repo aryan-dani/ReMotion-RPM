@@ -1,0 +1,21 @@
+#pragma once
+// Copy this file to config.h and fill in local credentials.
+// Never commit config.h with real Wi-Fi passwords or API tokens.
+
+#define WIFI_SSID "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+
+#define API_BATCH_URL "http://192.168.1.100:8000/api/ingest/batch"
+#define API_BEARER_TOKEN "REPLACE_WITH_RPM_API_TOKEN"
+
+#define DEVICE_ID "esp32-band-01"
+#define PATIENT_ID "patient-01"
+#define FIRMWARE_VERSION "0.1.0-ref"
+
+// Calibration offset from skin temperature (MAX30205) to approximate oral/core temp
+#define SKIN_TO_CORE_OFFSET_C 1.2f
+
+// Hardware pins for ESP32-S3 DevKitC-1
+#define I2C_SDA_PIN 8
+#define I2C_SCL_PIN 9
+#define BATTERY_ADC_PIN 4

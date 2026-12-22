@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+edge_client_queue*.db
+.pytest_cache/
+firmware/esp32_band/config.h

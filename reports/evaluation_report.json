@@ -1,0 +1,1146 @@
+{
+  "benchmark": {
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "patients_per_seed": 10,
+    "steps_per_patient": 240,
+    "step_interval_sec": 2.0,
+    "total_packets_across_seeds": 12000
+  },
+  "ablation": {
+    "activity_aware": {
+      "event_recall_mean": 1.0,
+      "event_recall_std": 0.0,
+      "tick_precision_mean": 0.9871,
+      "tick_precision_std": 0.0001,
+      "false_ticks_mean": 3.0,
+      "false_ticks_std": 0.0,
+      "post_cooldown_false_alerts_mean": 3.0,
+      "post_cooldown_false_alerts_std": 0.0
+    },
+    "adaptive_global_p95": {
+      "event_recall_mean": 0.48,
+      "event_recall_std": 0.04,
+      "tick_precision_mean": 0.3404,
+      "tick_precision_std": 0.0173,
+      "false_ticks_mean": 211.0,
+      "false_ticks_std": 9.0,
+      "post_cooldown_false_alerts_mean": 27.4,
+      "post_cooldown_false_alerts_std": 1.4
+    },
+    "naive_static": {
+      "event_recall_mean": 0.9,
+      "event_recall_std": 0.0,
+      "tick_precision_mean": 0.2128,
+      "tick_precision_std": 0.0014,
+      "false_ticks_mean": 799.2,
+      "false_ticks_std": 6.0,
+      "post_cooldown_false_alerts_mean": 66.8,
+      "post_cooldown_false_alerts_std": 1.0
+    }
+  },
+  "per_event_metrics": [
+    {
+      "scenario": "resting_tachycardia",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.9524,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.9756,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 2.0
+    },
+    {
+      "scenario": "resting_bradycardia",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.9444,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.9714,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 2.0
+    },
+    {
+      "scenario": "tachypnea",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.7778,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.875,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 8.0
+    },
+    {
+      "scenario": "diastolic_hypertension",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.8889,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.9412,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 4.0
+    },
+    {
+      "scenario": "spo2_desaturation",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.9474,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.973,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 2.0
+    },
+    {
+      "scenario": "abnormal_hr_recovery",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.7333,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.8462,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 8.0
+    },
+    {
+      "scenario": "rom_decline",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.9583,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.9787,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 2.0
+    },
+    {
+      "scenario": "slow_multiday_deterioration",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 0.956,
+      "tick_precision_std": 0.0005,
+      "tick_recall_mean": 0.5621,
+      "tick_recall_std": 0.0065,
+      "tick_f1_mean": 0.7079,
+      "tick_f1_std": 0.0053,
+      "mean_latency_s": 79.6
+    },
+    {
+      "scenario": "fever_onset",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 0.8889,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 0.9412,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 8.0
+    },
+    {
+      "scenario": "fall_event",
+      "events_detected": 5,
+      "events_total": 5,
+      "tick_precision_mean": 1.0,
+      "tick_precision_std": 0.0,
+      "tick_recall_mean": 1.0,
+      "tick_recall_std": 0.0,
+      "tick_f1_mean": 1.0,
+      "tick_f1_std": 0.0,
+      "mean_latency_s": 0.0
+    }
+  ],
+  "isolation_forest_standalone": {
+    "enabled": true,
+    "standalone_ticks_per_seed_mean": 0.0
+  },
+  "early_warning": {
+    "scenario": "slow_multiday_deterioration (patient-05)",
+    "start_step": 120,
+    "early_warning_step_mean": 159.8,
+    "naive_static_step_mean": 150.2,
+    "resting_static_step_mean": 210.4,
+    "lead_steps_vs_naive": -9.6,
+    "lead_steps_vs_resting": 50.6,
+    "trace": [
+      {
+        "step": 105,
+        "spo2": 94.9,
+        "temp_c": 36.79,
+        "hr": 76.6,
+        "ews": 13
+      },
+      {
+        "step": 106,
+        "spo2": 95.1,
+        "temp_c": 36.82,
+        "hr": 75.3,
+        "ews": 18
+      },
+      {
+        "step": 107,
+        "spo2": 95.3,
+        "temp_c": 36.86,
+        "hr": 77.0,
+        "ews": 12
+      },
+      {
+        "step": 108,
+        "spo2": 95.0,
+        "temp_c": 36.85,
+        "hr": 75.3,
+        "ews": 1
+      },
+      {
+        "step": 109,
+        "spo2": 95.4,
+        "temp_c": 36.91,
+        "hr": 73.8,
+        "ews": 0
+      },
+      {
+        "step": 110,
+        "spo2": 94.9,
+        "temp_c": 36.84,
+        "hr": 75.2,
+        "ews": 0
+      },
+      {
+        "step": 111,
+        "spo2": 95.5,
+        "temp_c": 36.78,
+        "hr": 77.4,
+        "ews": 0
+      },
+      {
+        "step": 112,
+        "spo2": 95.3,
+        "temp_c": 36.8,
+        "hr": 78.5,
+        "ews": 3
+      },
+      {
+        "step": 113,
+        "spo2": 95.7,
+        "temp_c": 36.82,
+        "hr": 77.9,
+        "ews": 3
+      },
+      {
+        "step": 114,
+        "spo2": 95.5,
+        "temp_c": 36.86,
+        "hr": 77.1,
+        "ews": 3
+      },
+      {
+        "step": 115,
+        "spo2": 95.3,
+        "temp_c": 36.83,
+        "hr": 72.9,
+        "ews": 0
+      },
+      {
+        "step": 116,
+        "spo2": 94.9,
+        "temp_c": 36.8,
+        "hr": 71.7,
+        "ews": 0
+      },
+      {
+        "step": 117,
+        "spo2": 95.2,
+        "temp_c": 36.77,
+        "hr": 72.9,
+        "ews": 0
+      },
+      {
+        "step": 118,
+        "spo2": 95.8,
+        "temp_c": 36.73,
+        "hr": 74.0,
+        "ews": 0
+      },
+      {
+        "step": 119,
+        "spo2": 95.2,
+        "temp_c": 36.69,
+        "hr": 73.6,
+        "ews": 0
+      },
+      {
+        "step": 120,
+        "spo2": 95.4,
+        "temp_c": 36.87,
+        "hr": 72.9,
+        "ews": 0
+      },
+      {
+        "step": 121,
+        "spo2": 95.6,
+        "temp_c": 36.84,
+        "hr": 72.2,
+        "ews": 0
+      },
+      {
+        "step": 122,
+        "spo2": 95.5,
+        "temp_c": 36.73,
+        "hr": 73.0,
+        "ews": 0
+      },
+      {
+        "step": 123,
+        "spo2": 95.1,
+        "temp_c": 36.9,
+        "hr": 72.9,
+        "ews": 0
+      },
+      {
+        "step": 124,
+        "spo2": 95.2,
+        "temp_c": 36.92,
+        "hr": 75.5,
+        "ews": 0
+      },
+      {
+        "step": 125,
+        "spo2": 95.1,
+        "temp_c": 36.72,
+        "hr": 77.2,
+        "ews": 0
+      },
+      {
+        "step": 126,
+        "spo2": 95.3,
+        "temp_c": 36.89,
+        "hr": 79.1,
+        "ews": 4
+      },
+      {
+        "step": 127,
+        "spo2": 95.3,
+        "temp_c": 36.97,
+        "hr": 78.2,
+        "ews": 9
+      },
+      {
+        "step": 128,
+        "spo2": 95.5,
+        "temp_c": 36.77,
+        "hr": 77.7,
+        "ews": 5
+      },
+      {
+        "step": 129,
+        "spo2": 95.3,
+        "temp_c": 36.88,
+        "hr": 75.8,
+        "ews": 4
+      },
+      {
+        "step": 130,
+        "spo2": 94.7,
+        "temp_c": 36.92,
+        "hr": 75.7,
+        "ews": 12
+      },
+      {
+        "step": 131,
+        "spo2": 94.5,
+        "temp_c": 36.92,
+        "hr": 75.3,
+        "ews": 20
+      },
+      {
+        "step": 132,
+        "spo2": 94.8,
+        "temp_c": 36.84,
+        "hr": 79.3,
+        "ews": 19
+      },
+      {
+        "step": 133,
+        "spo2": 94.4,
+        "temp_c": 37.02,
+        "hr": 79.9,
+        "ews": 30
+      },
+      {
+        "step": 134,
+        "spo2": 94.5,
+        "temp_c": 36.95,
+        "hr": 77.6,
+        "ews": 41
+      },
+      {
+        "step": 135,
+        "spo2": 94.7,
+        "temp_c": 36.9,
+        "hr": 76.5,
+        "ews": 36
+      },
+      {
+        "step": 136,
+        "spo2": 94.6,
+        "temp_c": 36.97,
+        "hr": 75.7,
+        "ews": 32
+      },
+      {
+        "step": 137,
+        "spo2": 93.9,
+        "temp_c": 36.88,
+        "hr": 78.5,
+        "ews": 37
+      },
+      {
+        "step": 138,
+        "spo2": 94.1,
+        "temp_c": 36.99,
+        "hr": 79.5,
+        "ews": 30
+      },
+      {
+        "step": 139,
+        "spo2": 94.3,
+        "temp_c": 37.01,
+        "hr": 81.1,
+        "ews": 35
+      },
+      {
+        "step": 140,
+        "spo2": 94.1,
+        "temp_c": 36.96,
+        "hr": 81.1,
+        "ews": 35
+      },
+      {
+        "step": 141,
+        "spo2": 94.0,
+        "temp_c": 37.05,
+        "hr": 83.8,
+        "ews": 39
+      },
+      {
+        "step": 142,
+        "spo2": 94.1,
+        "temp_c": 36.96,
+        "hr": 84.4,
+        "ews": 38
+      },
+      {
+        "step": 143,
+        "spo2": 94.4,
+        "temp_c": 37.03,
+        "hr": 83.2,
+        "ews": 33
+      },
+      {
+        "step": 144,
+        "spo2": 93.3,
+        "temp_c": 37.01,
+        "hr": 88.4,
+        "ews": 33
+      },
+      {
+        "step": 145,
+        "spo2": 94.2,
+        "temp_c": 36.92,
+        "hr": 93.6,
+        "ews": 33
+      },
+      {
+        "step": 146,
+        "spo2": 93.9,
+        "temp_c": 36.95,
+        "hr": 98.5,
+        "ews": 33
+      },
+      {
+        "step": 147,
+        "spo2": 93.1,
+        "temp_c": 36.93,
+        "hr": 101.0,
+        "ews": 33
+      },
+      {
+        "step": 148,
+        "spo2": 93.3,
+        "temp_c": 37.07,
+        "hr": 101.0,
+        "ews": 33
+      },
+      {
+        "step": 149,
+        "spo2": 93.6,
+        "temp_c": 36.95,
+        "hr": 99.7,
+        "ews": 33
+      },
+      {
+        "step": 150,
+        "spo2": 94.0,
+        "temp_c": 36.9,
+        "hr": 102.5,
+        "ews": 33
+      },
+      {
+        "step": 151,
+        "spo2": 94.3,
+        "temp_c": 36.95,
+        "hr": 103.1,
+        "ews": 33
+      },
+      {
+        "step": 152,
+        "spo2": 93.2,
+        "temp_c": 37.02,
+        "hr": 106.4,
+        "ews": 33
+      },
+      {
+        "step": 153,
+        "spo2": 93.7,
+        "temp_c": 37.05,
+        "hr": 108.4,
+        "ews": 33
+      },
+      {
+        "step": 154,
+        "spo2": 93.7,
+        "temp_c": 36.95,
+        "hr": 109.0,
+        "ews": 33
+      },
+      {
+        "step": 155,
+        "spo2": 93.8,
+        "temp_c": 37.12,
+        "hr": 106.3,
+        "ews": 33
+      },
+      {
+        "step": 156,
+        "spo2": 93.8,
+        "temp_c": 37.13,
+        "hr": 107.5,
+        "ews": 33
+      },
+      {
+        "step": 157,
+        "spo2": 93.0,
+        "temp_c": 37.06,
+        "hr": 106.6,
+        "ews": 33
+      },
+      {
+        "step": 158,
+        "spo2": 93.9,
+        "temp_c": 37.2,
+        "hr": 106.7,
+        "ews": 33
+      },
+      {
+        "step": 159,
+        "spo2": 93.2,
+        "temp_c": 37.07,
+        "hr": 106.0,
+        "ews": 33
+      },
+      {
+        "step": 160,
+        "spo2": 93.1,
+        "temp_c": 37.09,
+        "hr": 107.2,
+        "ews": 33
+      },
+      {
+        "step": 161,
+        "spo2": 93.5,
+        "temp_c": 37.2,
+        "hr": 106.3,
+        "ews": 33
+      },
+      {
+        "step": 162,
+        "spo2": 93.8,
+        "temp_c": 37.09,
+        "hr": 105.8,
+        "ews": 33
+      },
+      {
+        "step": 163,
+        "spo2": 93.6,
+        "temp_c": 37.18,
+        "hr": 105.1,
+        "ews": 33
+      },
+      {
+        "step": 164,
+        "spo2": 93.4,
+        "temp_c": 37.1,
+        "hr": 98.5,
+        "ews": 69
+      },
+      {
+        "step": 165,
+        "spo2": 93.4,
+        "temp_c": 37.2,
+        "hr": 97.5,
+        "ews": 80
+      },
+      {
+        "step": 166,
+        "spo2": 93.0,
+        "temp_c": 37.23,
+        "hr": 94.5,
+        "ews": 87
+      },
+      {
+        "step": 167,
+        "spo2": 93.4,
+        "temp_c": 37.19,
+        "hr": 91.6,
+        "ews": 86
+      },
+      {
+        "step": 168,
+        "spo2": 93.4,
+        "temp_c": 37.16,
+        "hr": 87.8,
+        "ews": 81
+      },
+      {
+        "step": 169,
+        "spo2": 93.2,
+        "temp_c": 37.31,
+        "hr": 87.5,
+        "ews": 70
+      },
+      {
+        "step": 170,
+        "spo2": 93.3,
+        "temp_c": 37.22,
+        "hr": 86.1,
+        "ews": 65
+      },
+      {
+        "step": 171,
+        "spo2": 93.8,
+        "temp_c": 37.26,
+        "hr": 87.6,
+        "ews": 55
+      },
+      {
+        "step": 172,
+        "spo2": 93.1,
+        "temp_c": 37.21,
+        "hr": 97.1,
+        "ews": 55
+      },
+      {
+        "step": 173,
+        "spo2": 93.1,
+        "temp_c": 37.3,
+        "hr": 103.8,
+        "ews": 55
+      },
+      {
+        "step": 174,
+        "spo2": 92.7,
+        "temp_c": 37.2,
+        "hr": 108.8,
+        "ews": 55
+      },
+      {
+        "step": 175,
+        "spo2": 93.3,
+        "temp_c": 37.19,
+        "hr": 113.7,
+        "ews": 55
+      },
+      {
+        "step": 176,
+        "spo2": 93.2,
+        "temp_c": 37.32,
+        "hr": 116.8,
+        "ews": 55
+      },
+      {
+        "step": 177,
+        "spo2": 92.8,
+        "temp_c": 37.3,
+        "hr": 117.9,
+        "ews": 55
+      },
+      {
+        "step": 178,
+        "spo2": 93.1,
+        "temp_c": 37.28,
+        "hr": 120.9,
+        "ews": 55
+      },
+      {
+        "step": 179,
+        "spo2": 93.2,
+        "temp_c": 37.28,
+        "hr": 124.6,
+        "ews": 55
+      },
+      {
+        "step": 180,
+        "spo2": 92.8,
+        "temp_c": 37.36,
+        "hr": 124.9,
+        "ews": 55
+      },
+      {
+        "step": 181,
+        "spo2": 92.0,
+        "temp_c": 37.23,
+        "hr": 124.7,
+        "ews": 55
+      },
+      {
+        "step": 182,
+        "spo2": 92.7,
+        "temp_c": 37.37,
+        "hr": 123.9,
+        "ews": 55
+      },
+      {
+        "step": 183,
+        "spo2": 92.6,
+        "temp_c": 37.35,
+        "hr": 127.3,
+        "ews": 55
+      },
+      {
+        "step": 184,
+        "spo2": 92.7,
+        "temp_c": 37.38,
+        "hr": 128.5,
+        "ews": 55
+      },
+      {
+        "step": 185,
+        "spo2": 92.6,
+        "temp_c": 37.3,
+        "hr": 129.4,
+        "ews": 55
+      },
+      {
+        "step": 186,
+        "spo2": 92.1,
+        "temp_c": 37.35,
+        "hr": 128.8,
+        "ews": 55
+      },
+      {
+        "step": 187,
+        "spo2": 92.2,
+        "temp_c": 37.32,
+        "hr": 130.3,
+        "ews": 55
+      },
+      {
+        "step": 188,
+        "spo2": 91.9,
+        "temp_c": 37.32,
+        "hr": 130.6,
+        "ews": 55
+      },
+      {
+        "step": 189,
+        "spo2": 92.5,
+        "temp_c": 37.33,
+        "hr": 128.1,
+        "ews": 55
+      },
+      {
+        "step": 190,
+        "spo2": 92.2,
+        "temp_c": 37.47,
+        "hr": 129.2,
+        "ews": 55
+      },
+      {
+        "step": 191,
+        "spo2": 92.0,
+        "temp_c": 37.41,
+        "hr": 128.1,
+        "ews": 56
+      },
+      {
+        "step": 192,
+        "spo2": 91.8,
+        "temp_c": 37.39,
+        "hr": 127.1,
+        "ews": 53
+      },
+      {
+        "step": 193,
+        "spo2": 92.1,
+        "temp_c": 37.45,
+        "hr": 128.3,
+        "ews": 54
+      },
+      {
+        "step": 194,
+        "spo2": 92.3,
+        "temp_c": 37.37,
+        "hr": 127.9,
+        "ews": 56
+      },
+      {
+        "step": 195,
+        "spo2": 91.9,
+        "temp_c": 37.43,
+        "hr": 125.5,
+        "ews": 59
+      },
+      {
+        "step": 196,
+        "spo2": 91.9,
+        "temp_c": 37.43,
+        "hr": 125.2,
+        "ews": 52
+      },
+      {
+        "step": 197,
+        "spo2": 91.9,
+        "temp_c": 37.47,
+        "hr": 126.0,
+        "ews": 51
+      },
+      {
+        "step": 198,
+        "spo2": 92.0,
+        "temp_c": 37.48,
+        "hr": 111.7,
+        "ews": 55
+      },
+      {
+        "step": 199,
+        "spo2": 91.7,
+        "temp_c": 37.47,
+        "hr": 107.9,
+        "ews": 57
+      },
+      {
+        "step": 200,
+        "spo2": 92.2,
+        "temp_c": 37.58,
+        "hr": 102.5,
+        "ews": 12
+      },
+      {
+        "step": 201,
+        "spo2": 91.9,
+        "temp_c": 37.42,
+        "hr": 100.4,
+        "ews": 17
+      },
+      {
+        "step": 202,
+        "spo2": 92.1,
+        "temp_c": 37.45,
+        "hr": 98.4,
+        "ews": 96
+      },
+      {
+        "step": 203,
+        "spo2": 92.2,
+        "temp_c": 37.44,
+        "hr": 98.2,
+        "ews": 17
+      },
+      {
+        "step": 204,
+        "spo2": 91.7,
+        "temp_c": 37.57,
+        "hr": 101.0,
+        "ews": 17
+      },
+      {
+        "step": 205,
+        "spo2": 91.7,
+        "temp_c": 37.47,
+        "hr": 98.6,
+        "ews": 17
+      },
+      {
+        "step": 206,
+        "spo2": 92.1,
+        "temp_c": 37.5,
+        "hr": 99.1,
+        "ews": 17
+      },
+      {
+        "step": 207,
+        "spo2": 91.9,
+        "temp_c": 37.58,
+        "hr": 95.3,
+        "ews": 17
+      },
+      {
+        "step": 208,
+        "spo2": 91.7,
+        "temp_c": 37.52,
+        "hr": 95.5,
+        "ews": 17
+      },
+      {
+        "step": 209,
+        "spo2": 92.2,
+        "temp_c": 37.49,
+        "hr": 93.9,
+        "ews": 17
+      },
+      {
+        "step": 210,
+        "spo2": 91.5,
+        "temp_c": 37.57,
+        "hr": 93.2,
+        "ews": 57
+      },
+      {
+        "step": 211,
+        "spo2": 91.9,
+        "temp_c": 37.49,
+        "hr": 92.8,
+        "ews": 59
+      },
+      {
+        "step": 212,
+        "spo2": 91.6,
+        "temp_c": 37.54,
+        "hr": 98.0,
+        "ews": 84
+      },
+      {
+        "step": 213,
+        "spo2": 91.4,
+        "temp_c": 37.59,
+        "hr": 98.7,
+        "ews": 86
+      },
+      {
+        "step": 214,
+        "spo2": 91.7,
+        "temp_c": 37.63,
+        "hr": 99.7,
+        "ews": 88
+      },
+      {
+        "step": 215,
+        "spo2": 90.9,
+        "temp_c": 37.68,
+        "hr": 96.8,
+        "ews": 88
+      },
+      {
+        "step": 216,
+        "spo2": 91.1,
+        "temp_c": 37.58,
+        "hr": 99.8,
+        "ews": 90
+      },
+      {
+        "step": 217,
+        "spo2": 91.4,
+        "temp_c": 37.61,
+        "hr": 99.2,
+        "ews": 91
+      },
+      {
+        "step": 218,
+        "spo2": 91.4,
+        "temp_c": 37.61,
+        "hr": 98.8,
+        "ews": 90
+      },
+      {
+        "step": 219,
+        "spo2": 91.2,
+        "temp_c": 37.63,
+        "hr": 96.9,
+        "ews": 88
+      },
+      {
+        "step": 220,
+        "spo2": 90.4,
+        "temp_c": 37.71,
+        "hr": 98.2,
+        "ews": 89
+      },
+      {
+        "step": 221,
+        "spo2": 91.0,
+        "temp_c": 37.73,
+        "hr": 98.0,
+        "ews": 89
+      },
+      {
+        "step": 222,
+        "spo2": 90.9,
+        "temp_c": 37.63,
+        "hr": 97.3,
+        "ews": 87
+      },
+      {
+        "step": 223,
+        "spo2": 90.6,
+        "temp_c": 37.63,
+        "hr": 96.5,
+        "ews": 85
+      },
+      {
+        "step": 224,
+        "spo2": 91.0,
+        "temp_c": 37.6,
+        "hr": 97.0,
+        "ews": 83
+      },
+      {
+        "step": 225,
+        "spo2": 90.8,
+        "temp_c": 37.72,
+        "hr": 98.6,
+        "ews": 99
+      },
+      {
+        "step": 226,
+        "spo2": 90.6,
+        "temp_c": 37.76,
+        "hr": 97.2,
+        "ews": 100
+      },
+      {
+        "step": 227,
+        "spo2": 90.6,
+        "temp_c": 37.72,
+        "hr": 96.6,
+        "ews": 100
+      },
+      {
+        "step": 228,
+        "spo2": 90.5,
+        "temp_c": 37.7,
+        "hr": 96.9,
+        "ews": 98
+      },
+      {
+        "step": 229,
+        "spo2": 90.2,
+        "temp_c": 37.74,
+        "hr": 98.0,
+        "ews": 100
+      },
+      {
+        "step": 230,
+        "spo2": 90.4,
+        "temp_c": 37.74,
+        "hr": 97.2,
+        "ews": 100
+      },
+      {
+        "step": 231,
+        "spo2": 90.6,
+        "temp_c": 37.69,
+        "hr": 96.1,
+        "ews": 97
+      },
+      {
+        "step": 232,
+        "spo2": 89.9,
+        "temp_c": 37.78,
+        "hr": 96.2,
+        "ews": 98
+      },
+      {
+        "step": 233,
+        "spo2": 90.5,
+        "temp_c": 37.79,
+        "hr": 95.4,
+        "ews": 98
+      },
+      {
+        "step": 234,
+        "spo2": 90.4,
+        "temp_c": 37.75,
+        "hr": 96.6,
+        "ews": 99
+      },
+      {
+        "step": 235,
+        "spo2": 90.4,
+        "temp_c": 37.73,
+        "hr": 95.5,
+        "ews": 97
+      },
+      {
+        "step": 236,
+        "spo2": 95.3,
+        "temp_c": 36.83,
+        "hr": 71.2,
+        "ews": 0
+      },
+      {
+        "step": 237,
+        "spo2": 95.0,
+        "temp_c": 36.79,
+        "hr": 70.9,
+        "ews": 0
+      },
+      {
+        "step": 238,
+        "spo2": 95.2,
+        "temp_c": 36.68,
+        "hr": 72.4,
+        "ews": 0
+      }
+    ]
+  },
+  "connectivity": {
+    "generated_total": 12000,
+    "stored_total": 12000,
+    "data_loss_total": 0,
+    "replayed_total": 210,
+    "duplicates_rejected_total": 20,
+    "order_violations_total": 0,
+    "offline_watchdogs_total": 5,
+    "maintenance_alerts_total": 10,
+    "gap_false_alarms_total": 0
+  },
+  "alert_fatigue": {
+    "clinical_alert_records_mean": 20.4,
+    "maintenance_alert_records_mean": 2.0,
+    "suppressed_duplicates_mean": 202.4
+  },
+  "performance": {
+    "measured_packets": 11790,
+    "throughput_packets_per_sec": 243.8,
+    "e2e_latency_mean_ms": 4.1,
+    "e2e_latency_p50_ms": 2.7,
+    "e2e_latency_p95_ms": 8.15,
+    "e2e_latency_p99_ms": 54.56
+  }
+}
